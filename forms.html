@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>KANTANKA CAMPUS RENTALS - Bookings</title>
+         <link rel="icon" type="image/png" href="favicon.png">
+        <link rel="stylesheet" href="designsheet.css">
+    </head>
+    <body>
+        <header class = "main-header">
+            <div>
+                <h1>Book Your Ride with Kantanka Campus Rentals</h1>
+            </div>
+            <div>
+                <p><em>Your Ride. Anytime. Anywhere.</em></p>
+            </div>
+        </header>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="home.html" target="_blank">Home</a></li>
+                <li><a href="about.html" target="_blank">About Us</a></li>
+                <li><a href="contact.html" target="_blank">Contact Us</a></li>
+                <li><a href="bookings.html" target="_blank">Bookings</a></li>
+                <li><a href="available.html" target="_blank">Available Cars </a></li>
+                <li><a href="website.html" target="_blank">Full Collection</a></li>
+            </ul>
+        </nav>
+
+        <hr>
+
+        <section class="content">
+            <h2>Book Your Ride</h2>
+            <p>Ready to hit the road? Use our easy booking form to reserve your vehicle today!</p>
+
+            <form action="submit_booking.php" method="post">
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" required><br><br>
+
+                <label for="car">Select Car:</label><br>
+               <select id="car" name="car" required>
+                        <option value="">--Select a Car--</option>
+                        <option value="Onantefo">Kantanka Onantefo</option>
+                        <option value="Omama">Kantanka Omama</option>
+                        <option value="Otumfuo">Kantanka Otumfuo</option>
+                        <option value="Nkunimdie">Kantanka Nkunimdie</option>
+                        <option value="K71">Kantanka K71</option>
+                        <option value="Amoanimaa">Kantanka Amoanimaa</option>
+                        <option value="Civic">Honda Civic</option>
+                        <option value="Corolla">Toyota GR Corolla</option>
+                        <option value="Elantra">Hyundai Elantra</option>
+                        <option value="Altima">Nissan Altima</option>
+                        <option value="Mazda">Mazda CX-5</option>
+                        <option value="S-Class">Mercedes-Benz S-Class</option>
+                        <option value="GLE">Mercedes-Benz GLE</option>
+                        <option value="BMW7">BMW 7 Series</option>
+                        <option value="F-Type">Jaguar F-Type</option>
+                        <option value="Vogue">Range Rover Vogue</option>
+                    </select>><br><br>
+
+                <label for="pickup_date">Pickup Date:</label><br>
+                <input type="date" id="pickup_date" name="pickup_date" required><br><br>
+
+                <label for="return_date">Return Date:</label><br>
+                <input type="date" id="return_date" name="return_date" required><br><br>
+            </form>
+        </section>
+    </body>
+</html>

@@ -1,0 +1,277 @@
+.main-header {
+    background-image: linear-gradient( rgba(0, 0, 0, 0.5),
+                                       rgba(0, 0, 0, 0.5)),
+                                       url("IMG_1374.jpeg");
+    
+    background-size: cover;
+    background-position: center;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* ===== BASE & RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+  font-size: 3rem;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #c9a84c;
+  text-align: center;
+  padding: 30px 20px 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #c9a84c;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 1.4rem;
+  color: #f0c040;
+  padding: 15px 0 5px;
+  letter-spacing: 1px;
+}
+
+h4 {
+  font-size: 1.1rem;
+  color: #aaaaaa;
+  text-align: center;
+  font-style: italic;
+  padding: 10px;
+}
+
+/* ===== PARAGRAPHS & TEXT ===== */
+p {
+  color: #cccccc;
+  font-size: 0.97rem;
+  margin: 8px 0;
+}
+
+em {
+  color: #c9a84c;
+  font-style: italic;
+}
+
+strong {
+  color: #ffffff;
+}
+
+/* ===== LAYOUT CONTAINER ===== */
+body > * {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== HERO / INTRO SECTION ===== */
+body > h1:first-of-type {
+  background: linear-gradient(135deg, #1a1a1a, #2c2c2c);
+  max-width: 100%;
+  padding: 60px 20px;
+  border-bottom: 3px solid #c9a84c;
+  text-shadow: 0 0 20px rgba(201, 168, 76, 0.4);
+}
+
+/* ===== CAR CARDS ===== */
+hr {
+  border: none;
+  border-top: 1px solid #2a2a2a;
+  margin: 30px 0;
+}
+
+/* Car section styling using h3 siblings */
+h3 {
+  background-color: #161616;
+  border-left: 4px solid #c9a84c;
+  padding: 12px 16px;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+/* ===== IMAGES ===== */
+img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  border: 2px solid #2a2a2a;
+  display: block;
+  margin: 15px 0;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+  border-color: #c9a84c;
+}
+
+/* ===== PRICING TEXT ===== */
+p:has(strong) {
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin: 5px 0;
+  border-left: 3px solid #333;
+}
+
+/* ===== BOOK NOW BUTTON (LINKS) ===== */
+a {
+  display: inline-block;
+  color: #c9a84c;
+  text-decoration: none;
+  border: 1px solid #c9a84c;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  margin: 10px 0 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a:hover {
+  background-color: #c9a84c;
+  color: #0d0d0d;
+  font-weight: bold;
+}
+
+/* ===== RESERVATION FORM ===== */
+form, 
+section:last-of-type {
+  background-color: #161616;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+input, select, textarea {
+  width: 100%;
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid #333;
+  border-radius: 5px;
+  padding: 10px 14px;
+  margin: 8px 0 16px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #c9a84c;
+}
+
+input[type="submit"], button {
+  background-color: #c9a84c;
+  color: #0d0d0d;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+input[type="submit"]:hover, button:hover {
+  background-color: #e6c060;
+}
+
+/* ===== FOOTER / NAV LINKS ===== */
+ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  background-color: #111111;
+  padding: 20px;
+  border-top: 2px solid #c9a84c;
+  margin-top: 40px;
+}
+
+ul li a {
+  border: none;
+  color: #aaaaaa;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  padding: 5px 10px;
+}
+
+ul li a:hover {
+  color: #c9a84c;
+  background-color: transparent;
+}
+
+/* ===== COPYRIGHT FOOTER ===== */
+body > p:last-of-type {
+  text-align: center;
+  color: #555555;
+  font-size: 0.8rem;
+  padding: 20px;
+  background-color: #0a0a0a;
+  border-top: 1px solid #1a1a1a;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9a84c;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e6c060;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
