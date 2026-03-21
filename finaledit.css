@@ -1,0 +1,126 @@
+/* ===== Car Container ===== */
+.car-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 32px 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* ===== Car Card ===== */
+.car-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 300px;
+  max-width: 340px;
+  background-color: #1a1a2e;
+  border: 1px solid #4a0080;
+  border-radius: 12px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(100, 0, 200, 0.3);
+}
+
+/* ===== Car Image ===== */
+.car-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* ===== Card Content ===== */
+.car-card h3 {
+  font-size: 1.1rem;
+  margin: 0 0 10px 0;
+  color: #ffffff;
+}
+
+.car-card p {
+  font-size: 0.9rem;
+  color: #cccccc;
+  line-height: 1.5;
+  margin: 0 0 12px 0;
+  flex-grow: 1;
+}
+
+/* ===== Pricing Info ===== */
+.car-card .price-info {
+  font-size: 0.85rem;
+  color: #bb86fc;
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+/* ===== Book Now Button ===== */
+.car-card a {
+  display: inline-block;
+  text-align: center;
+  background-color: #6a0dad;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+  margin-top: auto;
+}
+
+.car-card a:hover {
+  background-color: #8b00ff;
+}
+
+/* ===== Tablet & Mobile: Media Query ===== */
+@media (max-width: 768px) {
+  .car-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 12px;
+    gap: 16px;
+  }
+
+  .car-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .car-card h3 {
+    font-size: 1rem;
+  }
+
+  .car-card p,
+  .car-card .price-info {
+    font-size: 0.85rem;
+  }
+}
+
+/* ===== Extra Small Screens ===== */
+@media (max-width: 480px) {
+  .car-container {
+    padding: 12px 8px;
+  }
+
+  .car-card {
+    padding: 14px;
+    border-radius: 8px;
+  }
+
+  .car-card a {
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+}
