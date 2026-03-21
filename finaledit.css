@@ -1,126 +1,116 @@
-/* ===== Car Container ===== */
+/* RESET (because browsers have opinions we didn’t ask for) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL BODY */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #160202;
+}
+
+/* HEADER */
+.main-header {
+    text-align: center;
+    padding: 20px;
+    background-color: #111;
+    color: rgb(19, 1, 1);
+}
+
+/* INTRO SECTION */
+.intro {
+    text-align: center;
+    padding: 20px;
+}
+
+/* MAIN CAR SECTION */
+.car-section {
+    padding: 20px;
+}
+
+/* THIS IS WHERE THE MAGIC HAPPENS */
 .car-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 24px;
-  padding: 32px 16px;
-  max-width: 1200px;
-  margin: 0 auto;
-  box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;              /* allows wrapping on smaller screens */
+    justify-content: center;      /* center everything */
+    gap: 20px;                    /* space between cards */
 }
 
-/* ===== Car Card ===== */
+/* INDIVIDUAL CAR CARDS */
 .car-card {
-  display: flex;
-  flex-direction: column;
-  flex: 1 1 300px;
-  max-width: 340px;
-  background-color: #1a1a2e;
-  border: 1px solid #4a0080;
-  border-radius: 12px;
-  padding: 20px;
-  box-sizing: border-box;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background: rgb(15, 1, 1);
+    width: 300px;                 /* fixed width for nice grid */
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
 }
 
+/* HOVER EFFECT (because we like a little drama) */
 .car-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(100, 0, 200, 0.3);
+    transform: translateY(-5px);
 }
 
-/* ===== Car Image ===== */
+/* IMAGES */
 .car-image {
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-  object-fit: cover;
-  display: block;
-  margin-bottom: 16px;
-}
-
-/* ===== Card Content ===== */
-.car-card h3 {
-  font-size: 1.1rem;
-  margin: 0 0 10px 0;
-  color: #ffffff;
-}
-
-.car-card p {
-  font-size: 0.9rem;
-  color: #cccccc;
-  line-height: 1.5;
-  margin: 0 0 12px 0;
-  flex-grow: 1;
-}
-
-/* ===== Pricing Info ===== */
-.car-card .price-info {
-  font-size: 0.85rem;
-  color: #bb86fc;
-  margin-bottom: 16px;
-  line-height: 1.8;
-}
-
-/* ===== Book Now Button ===== */
-.car-card a {
-  display: inline-block;
-  text-align: center;
-  background-color: #6a0dad;
-  color: #ffffff;
-  padding: 10px 20px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 0.9rem;
-  transition: background-color 0.2s ease;
-  margin-top: auto;
-}
-
-.car-card a:hover {
-  background-color: #8b00ff;
-}
-
-/* ===== Tablet & Mobile: Media Query ===== */
-@media (max-width: 768px) {
-  .car-container {
-    flex-direction: column;
-    align-items: center;
-    padding: 20px 12px;
-    gap: 16px;
-  }
-
-  .car-card {
-    flex: 1 1 100%;
-    max-width: 100%;
     width: 100%;
-  }
-
-  .car-card h3 {
-    font-size: 1rem;
-  }
-
-  .car-card p,
-  .car-card .price-info {
-    font-size: 0.85rem;
-  }
+    height: auto;
+    border-radius: 8px;
 }
 
-/* ===== Extra Small Screens ===== */
-@media (max-width: 480px) {
-  .car-container {
-    padding: 12px 8px;
-  }
+/* BUTTON */
+.book-now {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background-color: black;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
-  .car-card {
-    padding: 14px;
-    border-radius: 8px;
-  }
+.book-now:hover {
+    background-color: #444;
+}
 
-  .car-card a {
-    padding: 10px;
-    font-size: 0.85rem;
-  }
+/* NAV */
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+    padding: 20px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: rgb(233, 228, 228);
+}
+
+/* FOOTER */
+.main-footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #130404;
+    color: rgb(240, 232, 232);
+    
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .car-card {
+        width: 45%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .car-card {
+        width: 100%;
+    }
 }
